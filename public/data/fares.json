@@ -1,43 +1,13 @@
 {
-  "status": "live",
+  "status": "pending",
   "source": "Aviasales (Travelpayouts Data API)",
-  "updated_at": "2026-12-17T21:15:33+00:00",
+  "updated_at": "2026-12-18T06:38:21+00:00",
   "max_age_hours": 6,
   "currency": "usd",
   "market": "us",
-  "no_data": [],
-  "fares": [
-    {
-      "origin": "DCA",
-      "destination": "SAL",
-      "price": 881,
-      "currency": "usd",
-      "round_trip": true,
-      "passengers": 1,
-      "trip_class": "economy",
-      "airline": "UA",
-      "transfers": 1,
-      "return_transfers": 1,
-      "departure_at": "2026-12-24T16:30:00-05:00",
-      "return_at": "2027-01-01T02:05:00-06:00",
-      "found_at": "2026-12-17T20:34:27+00:00",
-      "link": "https://www.aviasales.com/search/DCA2412SAL01011?t=UA17981298001798160100000565DCAIAHSAL17987691001798803960000521SALIAHDCA_60d976b21e69005e65a173791352421f_73423&search_date=17122026&expected_price_uuid=01a285b6-9e33-8040-2ada-f8ff9f1fddbd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SjwxFcxL4vytVVLbL7ggTg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=881&marker=791370"
-    },
-    {
-      "origin": "IAD",
-      "destination": "SAL",
-      "price": 829,
-      "currency": "usd",
-      "round_trip": true,
-      "passengers": 1,
-      "trip_class": "economy",
-      "airline": "CM",
-      "transfers": 1,
-      "return_transfers": 1,
-      "departure_at": "2026-12-24T04:22:00-05:00",
-      "return_at": "2027-01-01T04:56:00-06:00",
-      "found_at": "2026-12-17T20:34:27+00:00",
-      "link": "https://www.aviasales.com/search/IAD2412SAL01011?t=CM17980861201798155480001216IADPTYSAL17987793601798811880000482SALPTYIAD_a3eaf88c7394d1d6d6c554690bb1b83f_69116&search_date=17122026&expected_price_uuid=01a285b6-9e33-8040-2ada-f8ff9f1fddbd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n6DBbvybOq-erqfsPKViHA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=829&marker=791370"
-    }
-  ]
+  "no_data": [
+    "DCA",
+    "IAD"
+  ],
+  "fares": []
 }
