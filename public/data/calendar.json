@@ -1,6 +1,6 @@
 {
  "source": "Aviasales (Travelpayouts Data API, v3 grouped_prices)",
- "generated_at": "2026-12-19T08:01:18+00:00",
+ "generated_at": "2026-12-19T14:14:11+00:00",
  "currency": "usd",
  "market": "us",
  "origins": [
@@ -260,24 +260,24 @@
   {
    "origin": "IAD",
    "depart_date": "2026-12-28",
-   "return_date": "2027-01-02",
-   "price": 511,
+   "return_date": "2027-01-03",
+   "price": 1154,
    "airline": "F9",
    "transfers": 0,
    "return_transfers": 1,
-   "seen_date": "2026-12-12",
-   "link": "https://www.aviasales.com/search/IAD2812SAL02011?t=F917984443801798457400000277IADSAL17988948001798937460000651SALATLIAD_72696ba4da9ab9e9e3bba4078706e569_42393&search_date=12122026&expected_price_uuid=01a269cc-bda5-8040-65e9-5ae612ef1409&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dJj87z5EBR0gZbKZT9rmSQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=511&marker=791370"
+   "seen_date": "2026-12-18",
+   "link": "https://www.aviasales.com/search/IAD2812SAL03011?t=F917984443801798457400000277IADSAL17989623001799009340000724SALMIAIAD_08229f9d1cbac587c770973518002e5c_95745&search_date=18122026&expected_price_uuid=01a288cf-7daf-8040-aac3-9e12f9a2aa2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QxQ3iHD02LzQRewJSy6isg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=1154&marker=791370"
   },
   {
    "origin": "DCA",
    "depart_date": "2026-12-28",
-   "return_date": "2027-01-02",
-   "price": 1117,
+   "return_date": "2027-01-03",
+   "price": 1402,
    "airline": "AA",
    "transfers": 1,
-   "return_transfers": 1,
-   "seen_date": "2026-12-12",
-   "link": "https://www.aviasales.com/search/DCA2812SAL02011?t=AA17984460001798467060000411DCAMIASAL17988958201798930800000523SALMIADCA_4af78f1bc409f25b591af09cff7c7d0b_92704&search_date=12122026&expected_price_uuid=01a269cc-bda5-8040-65e9-5ae612ef1409&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ym-28K4cliwLprQF0TA-XA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=1117&marker=791370"
+   "return_transfers": 2,
+   "seen_date": "2026-12-18",
+   "link": "https://www.aviasales.com/search/DCA2812SAL03011?t=F917984910601798546620000986DCAMIASAL17989623001799065500001660SALMIADENDCA_fe82ac13684c6190a48aee66ba548ac7_116319&search_date=18122026&expected_price_uuid=01a288cf-7daf-8040-aac3-9e12f9a2aa2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MB7f-9iz0AYrGCsjNJVP6g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=1402&marker=791370"
   },
   {
    "origin": "IAD",
@@ -326,13 +326,13 @@
   {
    "origin": "IAD",
    "depart_date": "2026-12-31",
-   "return_date": "2027-01-02",
-   "price": 390,
-   "airline": "AV",
+   "return_date": "2027-01-09",
+   "price": 402,
+   "airline": "CM",
    "transfers": 1,
-   "return_transfers": 0,
-   "seen_date": "2026-12-12",
-   "link": "https://www.aviasales.com/search/IAD3112SAL02011?t=AV17987274001798839900001935IADBOGSAL17989215001798940100000250SALIAD_ddde36a9f210b1bfccbd9abb52192974_32378&search_date=12122026&expected_price_uuid=01a269cc-1270-8040-24a1-25d64020e22b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DwbJsEPY7Oh5mGa-GfxMzA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=390&marker=791370"
+   "return_transfers": 1,
+   "seen_date": "2026-12-15",
+   "link": "https://www.aviasales.com/search/IAD3112SAL09011?t=CM17986909201798720860000559IADPTYSAL17994798001799538060000911SALPTYIAD_b571cf79163ddc36266c87e516453729_33391&search_date=15122026&expected_price_uuid=01a2794d-7e20-8040-a0b7-f5247f59bd99&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eGUAH7ZMee7jsfgxGdlrug&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=402&marker=791370"
   },
   {
    "origin": "DCA",
@@ -591,23 +591,23 @@
    "origin": "IAD",
    "depart_date": "2027-02-28",
    "return_date": "2027-03-13",
-   "price": 367,
+   "price": 415,
    "airline": "AV",
    "transfers": 0,
    "return_transfers": 0,
    "seen_date": "2026-12-19",
-   "link": "https://www.aviasales.com/search/IAD2802SAL13031?t=AV18037836001803796200000270IADSAL18049695001804988100000250SALIAD_b8649630d024a3631b52e0df25588076_30559&search_date=19122026&expected_price_uuid=01a28c8c-22e9-8040-22f4-22085510feab&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DQAFR4LRCJM8UUzh4cOrjw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=367&marker=791370"
+   "link": "https://www.aviasales.com/search/IAD2802SAL13031?t=AV18037836001803796200000270IADSAL18049695001804988100000250SALIAD_b8649630d024a3631b52e0df25588076_34576&search_date=19122026&expected_price_uuid=01a28e9f-a95f-8040-2eb0-ad8ee8970c08&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DQAFR4LRCJM8UUzh4cOrjw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=415&marker=791370"
   },
   {
    "origin": "DCA",
    "depart_date": "2027-02-28",
    "return_date": "2027-03-13",
    "price": 526,
-   "airline": "UA",
+   "airline": "AA",
    "transfers": 1,
    "return_transfers": 1,
    "seen_date": "2026-12-19",
-   "link": "https://www.aviasales.com/search/DCA2802SAL13031?t=UA18038304001803854820000467DCAEWRSAL18049212001804971540000779SALIAHDCA_7fa5b43d8fca383b47c51d318b097f4f_43761&search_date=19122026&expected_price_uuid=01a28c8c-22e9-8040-22f4-22085510feab&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zJkTEeKF_0Hf_VfWwc45UQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=526&marker=791370"
+   "link": "https://www.aviasales.com/search/DCA2802SAL13031?t=AA18038058001803827460000421DCAMIASAL18049554001805014740000869SALDFWDCA_15f9dde0c11639f8ac05641a4d48334b_43761&search_date=19122026&expected_price_uuid=01a28e9f-a95f-8040-2eb0-ad8ee8970c08&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rp4tzLfo01FT-AO82TZbug&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=526&marker=791370"
   },
   {
    "origin": "IAD",
