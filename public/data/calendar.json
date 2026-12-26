@@ -1,6 +1,6 @@
 {
  "source": "Aviasales (Travelpayouts Data API, v3 grouped_prices)",
- "generated_at": "2026-12-26T00:01:44+00:00",
+ "generated_at": "2026-12-26T13:09:39+00:00",
  "currency": "usd",
  "market": "us",
  "origins": [
@@ -18,9 +18,9 @@
  "months": [
   {
    "month": "2026-12",
-   "min": 443,
+   "min": 473,
    "min_origin": "IAD",
-   "min_depart_date": "2026-12-28",
+   "min_depart_date": "2026-12-31",
    "min_seen_date": "2026-12-23",
    "days_with_data": 4
   },
@@ -114,17 +114,6 @@
   }
  ],
  "days": [
-  {
-   "origin": "IAD",
-   "depart_date": "2026-12-28",
-   "return_date": "2027-01-02",
-   "price": 443,
-   "airline": "CM",
-   "transfers": 1,
-   "return_transfers": 1,
-   "seen_date": "2026-12-23",
-   "link": "https://www.aviasales.com/search/IAD2812SAL02011?t=CM17984206801798461660000743IADPTYSAL17988657601798898280000482SALPTYIAD_985d582418e86f2970849e7d87359dc2_36450&search_date=23122026&expected_price_uuid=01a2a27c-a2ad-8040-2af4-3aabb295edeb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bT0YL_QAiY1cnYaRxq2SFA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=443&marker=791370"
-  },
   {
    "origin": "DCA",
    "depart_date": "2026-12-28",
