@@ -1,29 +1,13 @@
 {
-  "status": "live",
+  "status": "pending",
   "source": "Aviasales (Travelpayouts Data API)",
-  "updated_at": "2026-12-26T00:01:39+00:00",
+  "updated_at": "2026-12-26T05:56:39+00:00",
   "max_age_hours": 6,
   "currency": "usd",
   "market": "us",
   "no_data": [
-    "DCA"
+    "DCA",
+    "IAD"
   ],
-  "fares": [
-    {
-      "origin": "IAD",
-      "destination": "SAL",
-      "price": 415,
-      "currency": "usd",
-      "round_trip": true,
-      "passengers": 1,
-      "trip_class": "economy",
-      "airline": "AV",
-      "transfers": 0,
-      "return_transfers": 0,
-      "departure_at": "2027-01-21T03:00:00-05:00",
-      "return_at": "2027-02-16T20:25:00-06:00",
-      "found_at": "2026-12-25T23:05:46+00:00",
-      "link": "https://www.aviasales.com/search/IAD2101SAL16021?t=AV18005004001800513000000270IADSAL18028095001802828100000250SALIAD_94158e5491b6248d74e849236baa002d_33996&search_date=25122026&expected_price_uuid=01a2af74-05fe-8040-2aa5-c88e4fa33d71&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ap5syyHw2lN6nXJfWXsaQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=415&marker=791370"
-    }
-  ]
+  "fares": []
 }
