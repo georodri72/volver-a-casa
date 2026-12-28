@@ -1,13 +1,43 @@
 {
-  "status": "pending",
+  "status": "live",
   "source": "Aviasales (Travelpayouts Data API)",
-  "updated_at": "2026-12-27T20:42:22+00:00",
+  "updated_at": "2026-12-28T01:09:23+00:00",
   "max_age_hours": 6,
   "currency": "usd",
   "market": "us",
-  "no_data": [
-    "DCA",
-    "IAD"
-  ],
-  "fares": []
+  "no_data": [],
+  "fares": [
+    {
+      "origin": "DCA",
+      "destination": "SAL",
+      "price": 375,
+      "currency": "usd",
+      "round_trip": true,
+      "passengers": 1,
+      "trip_class": "economy",
+      "airline": "UA",
+      "transfers": 1,
+      "return_transfers": 1,
+      "departure_at": "2027-02-19T06:03:00-05:00",
+      "return_at": "2027-03-18T15:40:00-06:00",
+      "found_at": "2026-12-28T00:27:44+00:00",
+      "link": "https://www.aviasales.com/search/DCA1902SAL18031?t=UA18030169801803050640000621DCAIAHSAL18053844001805456820001087SALIAHDCA_c6dd9123d37624d55fb85133360a2a5b_30755&search_date=28122026&expected_price_uuid=01a2ba0b-c9c6-8040-6758-09ea0766f801&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0pmdioPPtdICLk9Brolz5g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=375&marker=791370"
+    },
+    {
+      "origin": "IAD",
+      "destination": "SAL",
+      "price": 644,
+      "currency": "usd",
+      "round_trip": true,
+      "passengers": 1,
+      "trip_class": "economy",
+      "airline": "N3",
+      "transfers": 0,
+      "return_transfers": 0,
+      "departure_at": "2027-01-01T02:55:00-05:00",
+      "return_at": "2027-01-31T20:03:00-06:00",
+      "found_at": "2026-12-27T23:36:27+00:00",
+      "link": "https://www.aviasales.com/search/IAD0101SAL31011?t=N317987721001798785120000277IADSAL18014257801801444500000252SALIAD_8b588c64e5d4115962ce14b805764247_52852&search_date=27122026&expected_price_uuid=01a2b9dc-d5ea-8030-2ac9-cf61897c7f1c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q06LxaCcm8vOEor_No6Low&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=644&marker=791370"
+    }
+  ]
 }
