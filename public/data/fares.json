@@ -1,29 +1,13 @@
 {
-  "status": "live",
+  "status": "pending",
   "source": "Aviasales (Travelpayouts Data API)",
-  "updated_at": "2026-12-28T08:10:56+00:00",
+  "updated_at": "2026-12-28T19:04:41+00:00",
   "max_age_hours": 6,
   "currency": "usd",
   "market": "us",
   "no_data": [
+    "DCA",
     "IAD"
   ],
-  "fares": [
-    {
-      "origin": "DCA",
-      "destination": "SAL",
-      "price": 378,
-      "currency": "usd",
-      "round_trip": true,
-      "passengers": 1,
-      "trip_class": "economy",
-      "airline": "UA",
-      "transfers": 1,
-      "return_transfers": 1,
-      "departure_at": "2027-03-13T19:45:00-05:00",
-      "return_at": "2027-03-21T22:54:00-06:00",
-      "found_at": "2026-12-28T04:29:51+00:00",
-      "link": "https://www.aviasales.com/search/DCA1303SAL21031?t=UA18049671001805060820001622DCAEWRSAL18056696401805718060000687SALEWRDCA_8e4d82c26b9201f79ab7976fb4ea261f_31087&search_date=28122026&expected_price_uuid=01a2bae9-75cf-8040-a143-e65a3db9c101&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4ySILP6CsuoIh-L43HCVUQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=378&marker=791370"
-    }
-  ]
+  "fares": []
 }
