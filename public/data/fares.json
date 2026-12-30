@@ -1,29 +1,29 @@
 {
   "status": "live",
   "source": "Aviasales (Travelpayouts Data API)",
-  "updated_at": "2026-12-29T18:51:37+00:00",
+  "updated_at": "2026-12-30T00:41:15+00:00",
   "max_age_hours": 6,
   "currency": "usd",
   "market": "us",
   "no_data": [
-    "IAD"
+    "DCA"
   ],
   "fares": [
     {
-      "origin": "DCA",
+      "origin": "IAD",
       "destination": "SAL",
-      "price": 392,
+      "price": 360,
       "currency": "usd",
       "round_trip": true,
       "passengers": 1,
       "trip_class": "economy",
-      "airline": "UA",
-      "transfers": 1,
-      "return_transfers": 1,
-      "departure_at": "2027-02-20T06:03:00-05:00",
-      "return_at": "2027-03-20T15:40:00-06:00",
-      "found_at": "2026-12-29T13:53:48+00:00",
-      "link": "https://www.aviasales.com/search/DCA2002SAL20031?t=UA18031033801803129540000496DCAIAHSAL18055572001805629620001087SALIAHDCA_7605c4ec7b97bb11604660d50d18b2e7_32244&search_date=29122026&expected_price_uuid=01a2c214-1f3b-8040-2111-3b6f0d717953&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e-rfNShUZcS0cOTrS_qwIw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=392&marker=791370"
+      "airline": "AV",
+      "transfers": 0,
+      "return_transfers": 0,
+      "departure_at": "2027-02-20T03:00:00-05:00",
+      "return_at": "2027-03-20T12:00:00-06:00",
+      "found_at": "2026-12-29T21:43:48+00:00",
+      "link": "https://www.aviasales.com/search/IAD2002SAL20031?t=AV18030924001803105000000270IADSAL18055440001805566500000255SALIAD_a702a84c8d9b8430fad0368dc9f207ba_29508&search_date=29122026&expected_price_uuid=01a2c3c2-6a3d-8040-28cc-0d50761773e9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f-yYk8PF-VCfJAuD7-If4g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=usd&expected_price=360&marker=791370"
     }
   ]
 }
